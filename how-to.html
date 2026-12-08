@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Use DOOR — REVE Boulder</title>
+<meta name="description" content="Set up the DOOR app and open any door at REVE Boulder: tap your phone or type your doorcode. Guest and delivery access, tips and help.">
+<style>
+:root { --ink: #2f2d2f; --ink-soft: #6b6762; --line: #eadfd3; --paper: #fbf3ea; --card: #fff; --accent: #de5426; --accent-soft: #fbe3d8; --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.45; }
+a { color: var(--accent); }
+.top { background: #2f2d2f; color: #fff; }
+.top-in { max-width: 980px; margin: 0 auto; padding: 12px 16px; display: flex; align-items: center; gap: 12px; }
+.top a.back { color: #fff; text-decoration: none; font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; gap: 6px; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 6px 12px; }
+.top a.back:hover { background: rgba(255,255,255,.1); }
+.top .pdf { margin-left: auto; color: #f3c5b2; font-size: 13px; font-weight: 700; text-decoration: none; }
+main { max-width: 980px; margin: 0 auto; padding: 18px 16px 40px; }
+.hero { display: flex; align-items: center; gap: 16px; margin: 6px 0 22px; }
+.hero-pill { flex: 1; border: 2.5px solid var(--accent); border-radius: 999px; padding: 14px 26px 16px; background: #fff; }
+.eyebrow { margin: 0; color: var(--accent); font-size: 13px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+h1 { margin: 2px 0 0; font-size: clamp(30px, 7vw, 48px); line-height: 1.05; letter-spacing: -.02em; }
+.logo { width: 76px; height: 76px; flex: none; }
+.logo path { fill: var(--accent); }
+.sec { display: flex; align-items: center; gap: 12px; margin: 26px 0 12px; color: var(--accent); font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.sec::after { content: ''; flex: 1; height: 1px; background: #e2c9b8; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 0; margin: 0; list-style: none; }
+.step { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; display: flex; gap: 12px; align-items: flex-start; }
+.num { width: 34px; height: 34px; flex: none; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; font-size: 16px; }
+.step h3 { margin: 4px 0 4px; font-size: 17px; display: flex; align-items: center; gap: 8px; }
+.step p { margin: 0; color: var(--ink-soft); font-size: 14.5px; }
+.app-ic { width: 22px; height: 22px; border-radius: 6px; background: #111; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.app-ic span { width: 9px; height: 12px; border: 2.5px solid #fff; border-radius: 3px; }
+.ways { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.way { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; display: flex; flex-direction: column; }
+.way h2 { margin: 0 0 12px; font-size: clamp(22px, 4.5vw, 28px); display: flex; align-items: center; gap: 10px; letter-spacing: -.01em; }
+.tag { width: 30px; height: 30px; border-radius: 8px; background: #111; color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 800; flex: none; }
+.art { border-radius: 14px; overflow: hidden; margin-bottom: 14px; }
+.art svg { display: block; width: 100%; height: auto; }
+ol.how { margin: 0; padding: 0; list-style: none; counter-reset: s; }
+ol.how li { counter-increment: s; position: relative; padding: 4px 0 6px 30px; font-size: 15.5px; }
+ol.how li::before { content: counter(s); position: absolute; left: 0; top: 4px; color: var(--accent); font-weight: 800; }
+ol.how li.or::before { content: 'or'; }
+ol.how li.or { counter-increment: none; }
+.callout { display: flex; gap: 14px; align-items: flex-start; border-radius: 14px; padding: 14px 16px; margin-top: 14px; font-size: 15px; }
+.callout svg { width: 30px; height: 30px; flex: none; margin-top: 2px; }
+.callout.warm { background: var(--accent-soft); }
+.callout.warm svg { color: var(--accent); }
+.callout.outline { background: #fff; border: 2px solid #2f2d2f; }
+.callout h3 { margin: 0 0 4px; font-size: 16.5px; }
+.callout p { margin: 0; }
+.tips { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 16px; font-size: 14px; color: var(--ink-soft); }
+.tips b { color: var(--ink); }
+.map-cta { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 22px; background: #2f2d2f; color: #fff; border-radius: 16px; padding: 16px 18px; }
+.map-cta p { margin: 0; font-size: 15px; }
+.map-cta a { background: var(--accent); color: #fff; text-decoration: none; font-weight: 800; border-radius: 999px; padding: 10px 18px; font-size: 15px; white-space: nowrap; }
+footer { text-align: center; font-size: 12.5px; color: var(--ink-soft); padding: 4px 16px 28px; }
+@media (max-width: 760px) {
+  .steps, .ways, .tips { grid-template-columns: 1fr; }
+  .hero { gap: 10px; }
+  .hero-pill { padding: 12px 18px 14px; border-radius: 26px; }
+  .logo { width: 56px; height: 56px; }
+}
+@media print { .top, .map-cta { display: none; } body { background: #fff; } }
+</style>
+</head>
+<body>
+<div class="top"><div class="top-in">
+  <a class="back" href="./">&larr; Door devices map</a>
+  <a class="pdf" href="how-to-use-door.pdf" download>Printable PDF</a>
+</div></div>
+
+<main>
+  <div class="hero">
+    <div class="hero-pill">
+      <p class="eyebrow">Building &amp; apartment access</p>
+      <h1>How to Use DOOR</h1>
+    </div>
+    <svg class="logo" viewBox="45 45 200 200" role="img" aria-label="REVE"><path d="M214.16,172.35c14.51-13.55,22.49-32.25,22.49-52.67c0-18.23-8.08-36.37-22.18-49.77 c-14.55-13.84-33.88-21.46-54.41-21.46c-19.35,0-107.73-0.11-108.62-0.11l0,0.42h-0.07v46.8h0.02l0,1.19l-0.06,0.05l0.06,0.07 l0,0.06c0.01,0,0.03,0,0.05,0l39.51,47.23H51.35v6.83h0.03v88.39h6.83v-75.04c1.53,0,3.88,0,6.88,0.01v75.04h6.83V178.9h6.88v60.46 h6.83v-45.9h6.99v45.9h6.83v-45.9h32.52l38.68,46.2h8.39l0.31-0.26l-38.46-45.94h9.73l38.76,46.2h8.92l-38.8-46.25 c3.02-0.07,6.01-0.28,8.94-0.63l39.33,46.88h8.92l-40.41-48.16c2.77-0.58,5.49-1.28,8.15-2.11l42.17,50.27h8.92l-44.25-52.74 C199.81,183.39,207.58,178.5,214.16,172.35z M85.62,150.98h6.99v6.55c-2.39,0-4.73,0-6.99-0.01V150.98z M78.79,157.51 c-2.44,0-4.73,0-6.88-0.01v-6.53h6.88V157.51z M160.97,150.98c18.99,0,33.3-13.33,33.3-31.02c0-16.27-14.71-30.01-32.11-30.01 c-4.03,0-34.68,0.04-62.72,0.08v-6.66c27.43-0.01,57.55-0.02,63.55-0.02c21.41,0,39.51,16.65,39.51,36.36 c0,21.94-17.36,37.87-41.28,37.87c-4.74,0-34.96-0.02-61.77-0.05v-6.55H160.97z M58.21,83.38c1.95,0,4.26,0,6.88,0l0,6.69 c-2.61,0-4.93,0.01-6.88,0.01V83.38z M155.36,144.15l-39.69-47.31c22.6-0.03,43.24-0.06,46.49-0.06c13.71,0,25.28,10.62,25.28,23.18 c0,14.02-11.13,24.19-26.47,24.19H155.36z M106.76,96.85l39.68,47.3h-9.92L96.86,96.86C100.13,96.85,103.44,96.85,106.76,96.85z M85.62,90.04v-6.67c2.28,0,4.62,0,6.99,0v6.66C90.24,90.04,87.9,90.04,85.62,90.04z M78.79,90.05c-2.39,0-4.7,0.01-6.88,0.01 l0-6.69c2.18,0,4.48,0,6.88,0V90.05z M87.95,96.87l39.66,47.28h-9.47L78.49,96.88C81.51,96.88,84.68,96.88,87.95,96.87z M92.61,164.35v7.72h-6.99v-7.72C87.89,164.35,90.22,164.35,92.61,164.35z M99.44,164.36c26.81,0.02,57.03,0.05,61.77,0.05 c13.41,0,25.66-4.53,34.47-12.77c8.8-8.22,13.64-19.56,13.64-31.93c0-11.08-4.9-22.09-13.45-30.22 c-8.8-8.37-20.48-12.98-32.89-12.98c-7.03,0-47.24,0.01-77.37,0.02V69.2c28.68-0.01,66.42-0.03,75.75-0.03 c14.72,0,28.57,5.45,38.98,15.35c9.98,9.49,15.71,22.28,15.71,35.08c0,30.4-24.01,52.47-57.1,52.47H99.44V164.36z M78.79,76.55 c-2.4,0-4.7,0-6.88,0l0-7.34c2.18,0,4.48,0,6.88,0V76.55z M65.09,76.55c-2.61,0-4.93,0-6.88,0v-7.34c1.95,0,4.26,0,6.88,0 L65.09,76.55z M58.21,62.38v-7.21c1.95,0,4.26,0.01,6.88,0.01l0,7.19C62.47,62.38,60.16,62.38,58.21,62.38z M60.35,96.91 c2.63,0,5.75-0.01,9.24-0.01l39.64,47.25h-9.36L60.35,96.91z M58.21,157.49v-6.52h6.88v6.52C62.09,157.5,59.74,157.5,58.21,157.49z M71.92,172.07v-7.74c2.14,0,4.44,0,6.88,0.01v7.73H71.92z M85.62,186.63v-7.73h6.99v7.73H85.62z M99.44,178.9h59.52 c17.85,0,34.13-6.02,45.84-16.96c11.66-10.89,18.09-25.93,18.09-42.34c0-14.67-6.5-29.26-17.83-40.03 c-11.69-11.11-27.2-17.23-43.69-17.23c-10.92,0-60.77,0.02-89.45,0.04l0-7.18c27.55,0.03,74.65,0.09,88.16,0.09 c18.77,0,36.42,6.95,49.7,19.58c12.75,12.12,20.06,28.45,20.06,44.82c0,38.8-30.61,66.96-72.79,66.96h-57.6V178.9z"/></svg>
+  </div>
+
+  <div class="sec">First time? Set up in 3 steps</div>
+  <ol class="steps">
+    <li class="step"><span class="num">1</span><div>
+      <h3><span class="app-ic" aria-hidden="true"><span></span></span>Download DOOR</h3>
+      <p>Free in the App Store or Google Play (by Latchable, Inc.).</p></div></li>
+    <li class="step"><span class="num">2</span><div>
+      <h3>Create your login</h3>
+      <p>Tap &ldquo;Forgot your password?&rdquo;, enter your email, and set a password from the link.</p></div></li>
+    <li class="step"><span class="num">3</span><div>
+      <h3>Turn on tap-to-unlock</h3>
+      <p>In app Settings, enable &ldquo;Hold near to unlock.&rdquo;</p></div></li>
+  </ol>
+
+  <div class="sec">Two ways to open any door</div>
+  <div class="ways">
+    <section class="way" aria-labelledby="wayA">
+      <h2 id="wayA"><span class="tag">A</span>Tap your phone</h2>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 400 230">
+          <rect width="400" height="230" fill="#fdeee4"/>
+          <!-- reader -->
+          <rect x="112" y="34" width="96" height="176" rx="44" fill="#2b2a2c"/>
+          <rect x="120" y="42" width="80" height="160" rx="38" fill="#3a393b"/>
+          <circle cx="160" cy="92" r="30" fill="#222"/>
+          <circle cx="160" cy="92" r="30" fill="none" stroke="#4a494b" stroke-width="2"/>
+          <rect x="151" y="134" width="18" height="46" rx="9" fill="#2a292b" stroke="#4a494b" stroke-width="2"/>
+          <!-- waves -->
+          <path d="M196 70 a32 32 0 0 1 0 44" fill="none" stroke="#de5426" stroke-width="5" stroke-linecap="round"/>
+          <path d="M208 60 a46 46 0 0 1 0 64" fill="none" stroke="#de5426" stroke-width="5" stroke-linecap="round" opacity=".75"/>
+          <path d="M220 50 a60 60 0 0 1 0 84" fill="none" stroke="#de5426" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+          <!-- phone -->
+          <g transform="rotate(12 290 125)">
+            <rect x="238" y="38" width="104" height="180" rx="16" fill="#1f1e20"/>
+            <rect x="245" y="46" width="90" height="164" rx="11" fill="#fff"/>
+            <rect x="270" y="70" width="40" height="40" rx="10" fill="#111"/>
+            <rect x="283" y="80" width="14" height="20" rx="4" fill="none" stroke="#fff" stroke-width="3.5"/>
+            <rect x="263" y="126" width="54" height="22" rx="11" fill="#de5426"/>
+            <text x="290" y="141" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">Unlock</text>
+            <rect x="262" y="160" width="56" height="5" rx="2.5" fill="#f2c9b7"/>
+            <rect x="262" y="172" width="44" height="5" rx="2.5" fill="#f2c9b7"/>
+          </g>
+        </svg>
+      </div>
+      <ol class="how">
+        <li>Open the DOOR app to the <b>Access</b> tab.</li>
+        <li>Tap your phone to the <b>center of the LATCH reader</b>.</li>
+        <li class="or">Tap <b>Unlock</b> next to the door&rsquo;s name in the app.</li>
+      </ol>
+    </section>
+
+    <section class="way" aria-labelledby="wayB">
+      <h2 id="wayB"><span class="tag">B</span>Type a Doorcode</h2>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 400 230">
+          <defs><radialGradient id="glass" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#2c2b2e"/><stop offset="1" stop-color="#141315"/></radialGradient></defs>
+          <rect width="400" height="230" fill="#eeeceb"/>
+          <rect x="190" y="22" width="150" height="196" rx="70" fill="#1d1c1e"/>
+          <circle cx="265" cy="98" r="64" fill="url(#glass)"/>
+          <g font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#e8e6e3" text-anchor="middle">
+            <text x="230" y="60">4</text><text x="252" y="50">5</text><text x="278" y="50">6</text><text x="300" y="60">7</text>
+            <text x="314" y="84">8</text><text x="314" y="112">9</text><text x="300" y="136">0</text>
+            <text x="216" y="84">3</text><text x="216" y="112">2</text><text x="230" y="136">1</text>
+          </g>
+          <text x="304" y="186" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1.5" fill="#bdbab6" text-anchor="middle">LATCH</text>
+          <!-- finger -->
+          <path d="M226 118 c-6 -4 -14 0 -14 8 l0 46 c-10 -8 -26 -6 -26 6 c0 8 12 20 22 32 l10 20 l62 0 l0 -40 c0 -10 -8 -14 -14 -12 c-2 -8 -10 -12 -16 -8 c-2 -6 -10 -10 -16 -6 l0 -38 c0 -6 -4 -10 -8 -8 z" fill="#f2c7a8" stroke="#d9a888" stroke-width="2"/>
+          <!-- code card -->
+          <rect x="24" y="132" width="168" height="72" rx="14" fill="#fff" stroke="#2f2d2f" stroke-width="2.5"/>
+          <text x="40" y="154" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6" fill="#6b6762">EXAMPLE CODE</text>
+          <text x="40" y="188" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#2f2d2f">123 45 67</text>
+        </svg>
+      </div>
+      <ol class="how">
+        <li>In DOOR &rsaquo; <b>Access</b>, tap the door&rsquo;s name, then <b>Doorcode</b> to see your 7-digit code.</li>
+        <li>Touch the reader&rsquo;s glass to light up the keypad.</li>
+        <li>Enter all 7 digits &mdash; the door unlocks.</li>
+      </ol>
+    </section>
+  </div>
+
+  <div class="callout warm">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="16.5" r="4"/><path d="M10.5 13.5L20 4M17 7l2.5 2.5M14.5 9.5l2 2"/></svg>
+    <p><b>You have two codes:</b> one for your apartment front door, and one for all common-area doors. They&rsquo;re permanent &mdash; <b>never share them.</b></p>
+  </div>
+
+  <div class="callout outline">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.3"/><path d="M2.8 20a6.2 6.2 0 0 1 12.4 0"/><circle cx="17" cy="9" r="2.6"/><path d="M16.2 14.2A5 5 0 0 1 21.5 19"/></svg>
+    <div>
+      <h3>Guests &amp; deliveries: Access &rsaquo; Guests</h3>
+      <p><b>Send doorcode</b> for one-day access (today or tomorrow; can expire 15 min after first use). <b>Send app access</b> for friends &amp; family with custom start/end times. Tip: text a code to yourself to share with drivers.</p>
+    </div>
+  </div>
+
+  <div class="tips">
+    <p><b>Android:</b> if tap-to-unlock won&rsquo;t work, temporarily turn off NFC in Settings &rsaquo; Connections.</p>
+    <p><b>Questions?</b> Leasing Office &middot; <a href="tel:+13035303046">(303) 530-3046</a> &middot; <a href="mailto:reve@northcoastliving.com">reve@northcoastliving.com</a></p>
+  </div>
+
+  <div class="map-cta">
+    <p><b>Where are the readers?</b> See every door device by floor and garage level, with photos.</p>
+    <a href="./">Open the map &rarr;</a>
+  </div>
+</main>
+<footer>REVE Boulder &middot; How to Use DOOR</footer>
+</body>
+</html>
