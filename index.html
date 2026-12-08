@@ -2,10 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>REVE Boulder — Door Devices</title>
 <meta name="description" content="Where the door access devices are at REVE Boulder, by floor and garage level, with photos.">
-<link rel="stylesheet" href="site.css?v=4">
+<link rel="icon" type="image/png" sizes="256x256" href="icons/r-mark.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#2f2d2f">
+<meta name="apple-mobile-web-app-title" content="REVE Doors">
+<link rel="stylesheet" href="site.css?v=5">
 </head>
 <body>
-<header><div class="hd"><div><h1>REVE Boulder — Door Devices</h1><p>Where the door access devices are, by floor and garage level. Tap a dot or a name to see photos.</p></div><a class="howto" href="how-to.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>How to use the DOOR app</a></div></header>
+<header><div class="hd"><img class="brand" src="icons/r-mark.png" alt="REVE" width="40" height="40"><div><h1>REVE Boulder — Door Devices</h1><p>Where the door access devices are, by floor and garage level. Tap a dot or a name to see photos.</p></div><a class="howto" href="how-to.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>How to use the DOOR app</a></div></header>
 <main>
   <div class="bar"><input type="search" id="q" placeholder="Search devices (e.g. mailroom, garage, B1)" aria-label="Search devices"><div id="note"></div></div>
   <div class="layout">
@@ -20,7 +25,7 @@
     <aside class="side" id="list"></aside>
   </div>
 </main>
-<footer>Updated <span id="upd"></span></footer>
+<footer><img class="foot-mark" src="icons/r-mark.png" alt="" width="18" height="18"><span>REVE Boulder · Updated <span id="upd"></span></span></footer>
 
 <div class="view" id="view" aria-hidden="true"><div class="card" role="dialog" aria-modal="true" aria-labelledby="vName">
   <div class="card-h"><div><b id="vName"></b><br><span id="vWhere"></span></div><button type="button" id="vClose">Close</button></div>

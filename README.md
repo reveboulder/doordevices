@@ -12,6 +12,7 @@ level, with photos: https://reveboulder.github.io/doordevices/
 - `photos/`: the photos. `photos.json` lists photos added, replaced or
   removed by hand (it overrides `data.json`).
 - `how-to.html` and `how-to-use-door.pdf`: How to Use DOOR.
+- `icons/` and `manifest.webmanifest`: the REVE R logo (browser tab, home-screen icon, header and footer).
 
 ## Updating
 
