@@ -2,13 +2,9 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>REVE Boulder — Door Devices</title>
 <meta name="description" content="Where the door access devices are at REVE Boulder, by floor and garage level, with photos.">
-<link rel="stylesheet" href="site.css?v=3">
+<link rel="stylesheet" href="site.css?v=4">
 </head>
 <body>
-<div class="admin-bar" id="adminBar"><div class="in">
-  <b>Admin mode</b><span>Tap a device to add, replace or remove its photos.</span>
-  <span class="sp"><button type="button" id="adminChange">Change token / password</button><button type="button" id="adminOut">Sign out</button></span>
-</div></div>
 <header><div class="hd"><div><h1>REVE Boulder — Door Devices</h1><p>Where the door access devices are, by floor and garage level. Tap a dot or a name to see photos.</p></div><a class="howto" href="how-to.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>How to use the DOOR app</a></div></header>
 <main>
   <div class="bar"><input type="search" id="q" placeholder="Search devices (e.g. mailroom, garage, B1)" aria-label="Search devices"><div id="note"></div></div>
@@ -24,35 +20,12 @@
     <aside class="side" id="list"></aside>
   </div>
 </main>
-<footer>Updated <span id="upd"></span> · <button type="button" class="admin-link" id="adminLink">Admin</button></footer>
+<footer>Updated <span id="upd"></span></footer>
 
 <div class="view" id="view" aria-hidden="true"><div class="card" role="dialog" aria-modal="true" aria-labelledby="vName">
   <div class="card-h"><div><b id="vName"></b><br><span id="vWhere"></span></div><button type="button" id="vClose">Close</button></div>
-  <div class="chips" id="vChips"></div><div class="body" id="vBody"></div><div class="body" id="vAdmin" hidden></div>
+  <div class="chips" id="vChips"></div><div class="body" id="vBody"></div>
 </div></div>
 
-<div class="dlg" id="dlgLogin"><form>
-  <h3>Admin</h3>
-  <p>Enter the Admin password to add or replace device photos.</p>
-  <label>Password<input type="password" id="loginPw" autocomplete="current-password" required></label>
-  <div class="err" id="loginErr"></div>
-  <div class="row"><button type="button" data-close>Cancel</button><button type="submit" class="primary">Sign in</button></div>
-</form></div>
-
-<div class="dlg" id="dlgSetup"><form>
-  <h3 id="setupTitle">Set up Admin</h3>
-  <p>Admin uploads photos straight into this site's GitHub repository. It needs a GitHub access token that can write to this one repository; the token is stored here only after being encrypted with your password, so the password is what protects it.</p>
-  <ol>
-    <li>On GitHub: <b>Settings › Developer settings › Personal access tokens › Fine-grained tokens › Generate new token</b>.</li>
-    <li>Repository access: <b>Only select repositories › reveboulder/doordevices</b>.</li>
-    <li>Permissions: <b>Contents: Read and write</b>. Generate and copy the token.</li>
-  </ol>
-  <label>GitHub token<input type="password" id="setupToken" autocomplete="off" spellcheck="false" required></label>
-  <label>Admin password (12+ characters)<input type="password" id="setupPw" autocomplete="new-password" minlength="12" required></label>
-  <label>Password again<input type="password" id="setupPw2" autocomplete="new-password" minlength="12" required></label>
-  <div class="err" id="setupErr"></div>
-  <div class="row"><button type="button" data-close>Cancel</button><button type="submit" class="primary" id="setupGo">Save</button></div>
-</form></div>
-
-<script src="site.js?v=2"></script>
+<script src="site.js?v=4"></script>
 </body></html>
